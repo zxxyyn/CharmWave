@@ -11,7 +11,7 @@ on:
 jobs:
   deploy-charmwave:
     name: "Deploy Instance"
-    runs-on: windows-latest
+    runs-on: windows-2022
 
     env:
       INSTANCE_ID: ${{ github.event.inputs.INSTANCE }}
